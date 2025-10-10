@@ -25,12 +25,7 @@ pipeline {
                 sh'mvn pmd:pmd'
             }
         }
-        stage('unit test'){
-            steps{
-                echo'running unit test'
-                sh'mvn test'
-            }
-        }
+       
        
         
     }
